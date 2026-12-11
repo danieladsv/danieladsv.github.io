@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#090b14" />
+  <meta name="description" content="Portfolio de Daniel — proyectos de desarrollo web, Java, software e inteligencia artificial." />
+  <title>Daniel — Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <div class="noise"></div>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#inicio" aria-label="Ir al inicio"><span class="brand-mark">D<span>.</span></span><span>daniel<span class="muted">/dev</span></span></a>
+    <nav class="nav" aria-label="Navegación principal">
+      <a href="#proyectos">Proyectos</a>
+      <a href="#sobre-mi">Sobre mí</a>
+      <a href="#tecnologias">Tecnologías</a>
+    </nav>
+    <a class="nav-cta" href="https://github.com/danieladsv" target="_blank" rel="noreferrer">GitHub <span>↗</span></a>
+    <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span></button>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="inicio">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span class="pulse"></span> PORTFOLIO DE DESARROLLO <span class="eyebrow-line"></span> 2026</div>
+        <h1>Construyo cosas<br>que viven en <span class="gradient-text">código.</span></h1>
+        <p class="hero-lead">Soy Daniel, desarrollador en formación. Me gusta convertir problemas complejos en experiencias digitales claras, útiles y bien construidas.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#proyectos">Explorar proyectos <span>↓</span></a>
+          <a class="button button-ghost" href="https://github.com/danieladsv" target="_blank" rel="noreferrer">Ver GitHub <span>↗</span></a>
+        </div>
+        <div class="hero-meta"><span class="meta-dot"></span> Disponible para aprender, crear y colaborar <span class="meta-divider">/</span> España</div>
+      </div>
+      <div class="hero-art reveal" aria-label="Ilustración abstracta de código">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="orb-core"><span class="bracket">&lt;</span><span class="orb-slash">/</span><span class="bracket">&gt;</span></div>
+        <div class="float-card code-float"><div class="code-top"><i></i><i></i><i></i><span>hello-world.js</span></div><div class="code-lines"><p><b>const</b> <em>developer</em> = {</p><p class="indent">curiosity: <strong>true</strong>,</p><p class="indent">coffee: <strong>"always"</strong>,</p><p class="indent">building: <strong>"the future"</strong></p><p>};</p></div></div>
+        <div class="float-chip chip-a">Java <span>✦</span></div>
+        <div class="float-chip chip-b">Web development</div>
+        <div class="float-chip chip-c">Problem solving ↗</div>
+        <div class="art-caption">IDEAS <span>→</span> CODE <span>→</span> IMPACT</div>
+      </div>
+      <div class="hero-bottom">
+        <div class="scroll-hint"><span class="scroll-icon">↓</span> SCROLL PARA EXPLORAR</div>
+        <div class="hero-index">01 <span>/</span> 04</div>
+      </div>
+    </section>
+
+    <section class="stats section-wrap reveal" aria-label="Resumen">
+      <div class="stat"><strong>07</strong><span>Repositorios<br>revisados</span></div>
+      <div class="stat"><strong>04</strong><span>Líneas de proyecto<br>destacadas</span></div>
+      <div class="stat"><strong>03<span class="stat-plus">+</span></strong><span>Áreas de desarrollo<br>exploradas</span></div>
+      <div class="stat-note">Aprender haciendo.<br><span>Iterar siempre.</span></div>
+    </section>
+
+    <section class="projects section-wrap" id="proyectos">
+      <div class="section-heading reveal">
+        <div><div class="eyebrow">01 — TRABAJO SELECCIONADO</div><h2>Proyectos<span class="gradient-text">.</span></h2></div>
+        <p>Una selección de proyectos reales de mis repositorios. Explora el código y descubre qué hay detrás de cada idea.</p>
+      </div>
+      <div class="filter-row reveal" role="group" aria-label="Filtrar proyectos">
+        <button class="filter active" data-filter="all">Todos <span>04</span></button>
+        <button class="filter" data-filter="web">Web</button>
+        <button class="filter" data-filter="java">Java</button>
+        <button class="filter" data-filter="ai">Algoritmos</button>
+      </div>
+      <div class="project-grid">
+        <article class="project-card project-featured reveal" data-category="web">
+          <div class="project-visual visual-esibuy">
+            <div class="visual-label">01 / FULL-STACK PLATFORM</div>
+            <div class="shop-window">
+              <div class="shop-sidebar"><b>esibuy<span>.</span></b><small>DISCOVER</small><i></i><i></i><i></i><small>ACCOUNT</small><i></i><i></i></div>
+              <div class="shop-main"><div class="shop-nav"><span>Marketplace</span><span>⌕　♡　◉</span></div><div class="shop-title">Find your<br><em>next favourite.</em></div><div class="shop-pills"><b>Technology</b><b>Home</b><b>Design</b></div><div class="shop-products"><div class="product p-one"><span>01</span></div><div class="product p-two"><span>02</span></div><div class="product p-three"><span>03</span></div></div></div>
+            </div>
+            <div class="visual-glow"></div>
+          </div>
+          <div class="project-info">
+            <div class="project-topline"><span class="project-type">PROYECTO COLABORATIVO</span><span class="project-number">01 — 04</span></div>
+            <h3>ESIBuy <span class="arrow">↗</span></h3>
+            <p>Marketplace de comercio electrónico seguro con áreas diferenciadas para clientes, vendedores y administración. Arquitectura modular, autenticación reforzada y desarrollo ágil por sprints.</p>
+            <div class="tag-row"><span>Java</span><span>Spring Boot</span><span>Angular</span><span>MongoDB</span><span>Security</span></div>
+            <a class="project-link" href="https://github.com/ESIBuy-2026-2027/ESIBuy-2026-27" target="_blank" rel="noreferrer">Explorar repositorio <span>↗</span></a>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-category="web">
+          <div class="project-visual visual-maintenance">
+            <div class="visual-label">02 / PRODUCT EVOLUTION</div>
+            <div class="dashboard">
+              <div class="dash-head"><span>ESIBuy / Workspace</span><b>● LIVE</b></div>
+              <div class="dash-body"><div class="dash-side"><i></i><i></i><i></i><i></i></div><div class="dash-content"><small>OVERVIEW</small><h4>Good afternoon.</h4><div class="dash-metrics"><span><i></i><i></i><i></i></span><span><i></i><i></i><i></i></span></div><div class="dash-chart"><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b></div></div></div>
+            </div>
+            <div class="visual-glow"></div>
+          </div>
+          <div class="project-info">
+            <div class="project-topline"><span class="project-type">MANTENIMIENTO & EVOLUCIÓN</span><span class="project-number">02 — 04</span></div>
+            <h3>ESIBuy · Evolution <span class="arrow">↗</span></h3>
+            <p>Continuidad del marketplace: evolución de funcionalidades, experiencia de usuario y mantenimiento de una aplicación web con frontend React y backend Spring Boot.</p>
+            <div class="tag-row"><span>React</span><span>Vite</span><span>Spring Boot</span><span>Testing</span><span>SonarQube</span></div>
+            <a class="project-link" href="https://github.com/ESIBuy-2026-2027/ESIBuy-Mantenimiento" target="_blank" rel="noreferrer">Explorar repositorio <span>↗</span></a>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-category="web">
+          <div class="project-visual visual-tickets">
+            <div class="visual-label">03 / WEB APPLICATION</div>
+            <div class="ticket-scene"><div class="ticket ticket-back"></div><div class="ticket ticket-front"><div class="ticket-brand">ESI<span>ENTRADAS</span></div><div class="ticket-title">Live the<br><em>moment.</em></div><div class="ticket-line"></div><div class="ticket-foot"><span>ADMIT ONE</span><span>№ 002481</span></div><div class="ticket-stamp">★</div></div><div class="ticket-orbit"></div></div>
+            <div class="visual-glow"></div>
+          </div>
+          <div class="project-info">
+            <div class="project-topline"><span class="project-type">DISEÑO DE SOFTWARE</span><span class="project-number">03 — 04</span></div>
+            <h3>ESI Entradas <span class="arrow">↗</span></h3>
+            <p>Proyecto de diseño de software que integra módulos de gestión de entradas, usuarios, interfaz web y scripts SQL para la persistencia de datos.</p>
+            <div class="tag-row"><span>Angular</span><span>SQL</span><span>Backend</span><span>Software Design</span></div>
+            <a class="project-link" href="https://github.com/danieladsv/practica-extraordinaria-final" target="_blank" rel="noreferrer">Explorar repositorio <span>↗</span></a>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-category="java ai">
+          <div class="project-visual visual-loopover">
+            <div class="visual-label">04 / SEARCH & OPTIMIZATION</div>
+            <div class="puzzle-wrap"><div class="puzzle-grid"><span>4</span><span>1</span><span>3</span><span>2</span><span>5</span><span>6</span><span>7</span><span>8</span><span class="empty"></span></div><div class="puzzle-eq">A* <span>+</span> heuristics</div><div class="puzzle-path">↗ ↘ ↗ ↗</div></div>
+            <div class="visual-glow"></div>
+          </div>
+          <div class="project-info">
+            <div class="project-topline"><span class="project-type">INTELIGENCIA ARTIFICIAL</span><span class="project-number">04 — 04</span></div>
+            <h3>Loopover Solver <span class="arrow">↗</span></h3>
+            <p>Resolución del puzle Loopover mediante búsqueda en espacio de estados, gestión de nodos visitados y heurísticas. Varias iteraciones del trabajo están agrupadas en el portfolio.</p>
+            <div class="tag-row"><span>Java 17</span><span>Maven</span><span>Heuristics</span><span>State-space search</span></div>
+            <div class="project-links-inline"><a class="project-link" href="https://github.com/danieladsv/loopover" target="_blank" rel="noreferrer">loopover ↗</a><a class="project-link" href="https://github.com/danieladsv/LAB" target="_blank" rel="noreferrer">LAB ↗</a><a class="project-link" href="https://github.com/danieladsv/loopover2" target="_blank" rel="noreferrer">loopover2 ↗</a><a class="project-link" href="https://github.com/danieladsv/loopover3" target="_blank" rel="noreferrer">loopover3 ↗</a></div>
+          </div>
+        </article>
+      </div>
+      <div class="private-note reveal"><span class="lock">⌑</span><p>Algunos repositorios personales están configurados como privados. Los enlaces funcionan para las cuentas con permiso de acceso.</p></div>
+    </section>
+
+    <section class="about section-wrap" id="sobre-mi">
+      <div class="about-left reveal"><div class="eyebrow">02 — UN POCO SOBRE MÍ</div><h2>Curiosidad<br>construida en<br><span class="gradient-text">cada commit.</span></h2></div>
+      <div class="about-right reveal">
+        <p class="about-big">Me interesa entender cómo funcionan las cosas, diseñar soluciones y llevarlas del concepto a una implementación funcional.</p>
+        <p>Mis repositorios reflejan el camino: desarrollo web full-stack, diseño de software, seguridad, trabajo colaborativo y algoritmos de búsqueda. Me gusta aprender tecnologías nuevas y mejorar cada iteración.</p>
+        <div class="about-signature"><span class="signature-mark">D.</span><span>Daniel<br><small>Developer in progress</small></span></div>
+      </div>
+    </section>
+
+    <section class="stack section-wrap" id="tecnologias">
+      <div class="section-heading reveal"><div><div class="eyebrow">03 — HERRAMIENTAS</div><h2>Tech <span class="gradient-text">stack.</span></h2></div><p>Tecnologías identificadas en los repositorios revisados y herramientas presentes en los proyectos.</p></div>
+      <div class="stack-grid reveal">
+        <div class="stack-card"><span class="stack-icon">☕</span><b>Java</b><small>Backend · Algorithms</small></div>
+        <div class="stack-card"><span class="stack-icon">◈</span><b>Spring Boot</b><small>API · Security</small></div>
+        <div class="stack-card"><span class="stack-icon">△</span><b>Angular</b><small>Frontend</small></div>
+        <div class="stack-card"><span class="stack-icon">⚛</span><b>React</b><small>Frontend · Vite</small></div>
+        <div class="stack-card"><span class="stack-icon">◉</span><b>MongoDB</b><small>Database · NoSQL</small></div>
+        <div class="stack-card"><span class="stack-icon">▤</span><b>SQL</b><small>Data modelling</small></div>
+        <div class="stack-card"><span class="stack-icon">⌘</span><b>Git</b><small>Version control</small></div>
+        <div class="stack-card"><span class="stack-icon">◎</span><b>Azure DevOps</b><small>Agile · CI/CD</small></div>
+      </div>
+    </section>
+
+    <section class="contact section-wrap reveal" id="contacto">
+      <div class="contact-orb"></div>
+      <div class="eyebrow">04 — ¿HABLAMOS?</div>
+      <h2>La próxima idea<br>puede ser <span class="gradient-text">la nuestra.</span></h2>
+      <p>¿Tienes un proyecto, una oportunidad o simplemente quieres intercambiar ideas? Estoy al otro lado.</p>
+      <a class="button button-primary" href="https://github.com/danieladsv" target="_blank" rel="noreferrer">Conecta en GitHub <span>↗</span></a>
+      <div class="contact-bottom"><span>HECHO CON CURIOSIDAD <b>✳</b></span><span>© 2026 DANIEL</span></div>
+    </section>
+  </main>
+  <footer class="footer"><a class="brand" href="#inicio"><span class="brand-mark">D<span>.</span></span><span>daniel<span class="muted">/dev</span></span></a><span>Diseñado para crecer, igual que el código.</span><a href="#inicio">Volver arriba ↑</a></footer>
+</body>
+</html>
